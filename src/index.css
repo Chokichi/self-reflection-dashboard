@@ -1,0 +1,74 @@
+:root {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: #1a1b1e;
+  background-color: #f0f1f3;
+  --border: #e2e4e8;
+  --muted: #5c5e62;
+  --panel: #ffffff;
+  --panel-hover: #f5f6f8;
+  --accent: #2563eb;
+  --error: #b91c1c;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #e4e5e9;
+    background-color: #161719;
+    --border: #2c2e32;
+    --muted: #9b9da2;
+    --panel: #1c1d20;
+    --panel-hover: #25262a;
+    --accent: #3b82f6;
+    --error: #f87171;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+a {
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--panel);
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+button:hover {
+  border-color: var(--accent);
+}

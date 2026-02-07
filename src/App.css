@@ -1,0 +1,176 @@
+.app {
+  min-height: 100vh;
+  padding: 0 1.5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.app-header {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.app-main {
+  padding-top: 1.5rem;
+}
+
+.semester-selector {
+  margin-bottom: 2rem;
+}
+
+.semester-selector h2,
+.section h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.section-desc {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  max-width: 72ch;
+}
+
+.selector-hint {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.selector-loading,
+.selector-error {
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.selector-error {
+  color: var(--error);
+}
+
+.selector-error code {
+  background: rgba(0, 0, 0, 0.15);
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.selector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.selector-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--panel);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.selector-card:hover {
+  border-color: var(--accent);
+  background: var(--panel-hover);
+}
+
+.selector-card input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.card-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.card-meta {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.radar-placeholder {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  background: var(--panel);
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+}
+
+.radar-wrap {
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid var(--border);
+}
+
+.summary-empty {
+  color: var(--muted);
+  padding: 1rem 0;
+}
+
+.summary-table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.summary-table th,
+.summary-table td {
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.summary-table th {
+  font-weight: 600;
+  background: var(--panel-hover);
+  white-space: nowrap;
+}
+
+.summary-table td.label-cell {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.summary-table td.overall {
+  font-weight: 600;
+}
+
+.summary-table tbody tr:hover {
+  background: var(--panel-hover);
+}
+
+.summary-table th[title] {
+  cursor: help;
+}

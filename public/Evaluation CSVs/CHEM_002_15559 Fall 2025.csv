@@ -1,0 +1,102 @@
+class_semester,section,question_number,question_text,response_option,weight,frequency,percent,response_rate_percent,n_responded,n_total,mean,std,median,written_response
+CHEM_002_15559 Fall 2025,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Disagree,1,1,8.33,66.67,12,18,3,0.85,3,
+CHEM_002_15559 Fall 2025,rating,1,The materials used for this course/appointment/interaction were helpful,Disagree,2,1,8.33,66.67,12,18,3,0.85,3,
+CHEM_002_15559 Fall 2025,rating,1,The materials used for this course/appointment/interaction were helpful,Agree,3,7,58.33,66.67,12,18,3,0.85,3,
+CHEM_002_15559 Fall 2025,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Agree,4,3,25,66.67,12,18,3,0.85,3,
+CHEM_002_15559 Fall 2025,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Disagree,1,1,8.33,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,2,The objectives of this course/appointment/interaction were explained and met,Disagree,2,0,0,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,2,The objectives of this course/appointment/interaction were explained and met,Agree,3,6,50,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Agree,4,5,41.67,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,3,The course/appointment/interaction was well organized,Strongly Disagree,1,2,16.67,66.67,12,18,2.92,1.08,3,
+CHEM_002_15559 Fall 2025,rating,3,The course/appointment/interaction was well organized,Disagree,2,1,8.33,66.67,12,18,2.92,1.08,3,
+CHEM_002_15559 Fall 2025,rating,3,The course/appointment/interaction was well organized,Agree,3,5,41.67,66.67,12,18,2.92,1.08,3,
+CHEM_002_15559 Fall 2025,rating,3,The course/appointment/interaction was well organized,Strongly Agree,4,4,33.33,66.67,12,18,2.92,1.08,3,
+CHEM_002_15559 Fall 2025,rating,4,I had the opportunity to ask questions,Strongly Disagree,1,1,8.33,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,4,I had the opportunity to ask questions,Disagree,2,0,0,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,4,I had the opportunity to ask questions,Agree,3,2,16.67,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,4,I had the opportunity to ask questions,Strongly Agree,4,9,75,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,5,"I was able to get personal assistance, if needed",Strongly Disagree,1,1,8.33,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,5,"I was able to get personal assistance, if needed",Disagree,2,0,0,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,5,"I was able to get personal assistance, if needed",Agree,3,2,16.67,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,5,"I was able to get personal assistance, if needed",Strongly Agree,4,9,75,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Disagree,1,1,8.33,66.67,12,18,3.33,0.98,4,
+CHEM_002_15559 Fall 2025,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Disagree,2,1,8.33,66.67,12,18,3.33,0.98,4,
+CHEM_002_15559 Fall 2025,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Agree,3,3,25,66.67,12,18,3.33,0.98,4,
+CHEM_002_15559 Fall 2025,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Agree,4,7,58.33,66.67,12,18,3.33,0.98,4,
+CHEM_002_15559 Fall 2025,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Disagree,1,1,8.33,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,7,Questions were adequately covered during the course/appointment/interactions,Disagree,2,0,0,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,7,Questions were adequately covered during the course/appointment/interactions,Agree,3,6,50,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Agree,4,5,41.67,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Disagree,1,1,8.33,66.67,12,18,3.42,0.9,4,
+CHEM_002_15559 Fall 2025,rating,8,The instructor/counselor/librarian was clear when answering questions,Disagree,2,0,0,66.67,12,18,3.42,0.9,4,
+CHEM_002_15559 Fall 2025,rating,8,The instructor/counselor/librarian was clear when answering questions,Agree,3,4,33.33,66.67,12,18,3.42,0.9,4,
+CHEM_002_15559 Fall 2025,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Agree,4,7,58.33,66.67,12,18,3.42,0.9,4,
+CHEM_002_15559 Fall 2025,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Disagree,1,0,0,66.67,12,18,3.5,0.52,3.5,
+CHEM_002_15559 Fall 2025,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Disagree,2,0,0,66.67,12,18,3.5,0.52,3.5,
+CHEM_002_15559 Fall 2025,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Agree,3,6,50,66.67,12,18,3.5,0.52,3.5,
+CHEM_002_15559 Fall 2025,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Agree,4,6,50,66.67,12,18,3.5,0.52,3.5,
+CHEM_002_15559 Fall 2025,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Disagree,1,1,8.33,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Disagree,2,0,0,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Agree,3,5,41.67,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Agree,4,6,50,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Disagree,1,1,8.33,66.67,12,18,2.83,0.83,3,
+CHEM_002_15559 Fall 2025,rating,11,The methods used by the instructor/counselor/librarian were effective,Disagree,2,2,16.67,66.67,12,18,2.83,0.83,3,
+CHEM_002_15559 Fall 2025,rating,11,The methods used by the instructor/counselor/librarian were effective,Agree,3,7,58.33,66.67,12,18,2.83,0.83,3,
+CHEM_002_15559 Fall 2025,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Agree,4,2,16.67,66.67,12,18,2.83,0.83,3,
+CHEM_002_15559 Fall 2025,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Disagree,1,0,0,66.67,12,18,3.5,0.67,4,
+CHEM_002_15559 Fall 2025,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Disagree,2,1,8.33,66.67,12,18,3.5,0.67,4,
+CHEM_002_15559 Fall 2025,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Agree,3,4,33.33,66.67,12,18,3.5,0.67,4,
+CHEM_002_15559 Fall 2025,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Agree,4,7,58.33,66.67,12,18,3.5,0.67,4,
+CHEM_002_15559 Fall 2025,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Disagree,1,1,8.33,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Disagree,2,0,0,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Agree,3,5,41.67,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Agree,4,6,50,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Disagree,1,1,8.33,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Disagree,2,0,0,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Agree,3,2,16.67,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Agree,4,9,75,66.67,12,18,3.58,0.9,4,
+CHEM_002_15559 Fall 2025,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Disagree,1,1,8.33,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Disagree,2,1,8.33,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Agree,3,8,66.67,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Agree,4,2,16.67,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Disagree,1,1,8.33,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Disagree,2,0,0,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Agree,3,5,41.67,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Agree,4,6,50,66.67,12,18,3.33,0.89,3.5,
+CHEM_002_15559 Fall 2025,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Disagree,1,1,8.33,66.67,12,18,3.17,0.83,3,
+CHEM_002_15559 Fall 2025,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Disagree,2,0,0,66.67,12,18,3.17,0.83,3,
+CHEM_002_15559 Fall 2025,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Agree,3,7,58.33,66.67,12,18,3.17,0.83,3,
+CHEM_002_15559 Fall 2025,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Agree,4,4,33.33,66.67,12,18,3.17,0.83,3,
+CHEM_002_15559 Fall 2025,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Disagree,1,1,8.33,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Disagree,2,0,0,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Agree,3,6,50,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Agree,4,5,41.67,66.67,12,18,3.25,0.87,3,
+CHEM_002_15559 Fall 2025,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Disagree,1,1,8.33,66.67,12,18,3.17,0.94,3,
+CHEM_002_15559 Fall 2025,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Disagree,2,1,8.33,66.67,12,18,3.17,0.94,3,
+CHEM_002_15559 Fall 2025,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Agree,3,5,41.67,66.67,12,18,3.17,0.94,3,
+CHEM_002_15559 Fall 2025,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Agree,4,5,41.67,66.67,12,18,3.17,0.94,3,
+CHEM_002_15559 Fall 2025,rating,20,"If asked, I would recommend this course/service to other students",Strongly Disagree,1,1,8.33,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,20,"If asked, I would recommend this course/service to other students",Disagree,2,1,8.33,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,20,"If asked, I would recommend this course/service to other students",Agree,3,8,66.67,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,rating,20,"If asked, I would recommend this course/service to other students",Strongly Agree,4,2,16.67,66.67,12,18,2.92,0.79,3,
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,"He is really polite and willing to help even outside his office hours, and really appreciate it."
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,Professor moves through the material at a pace that students can keep up with and pauses for questions.
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,He makes each chapter we are learning interesting and simplifying the process so students won’t overthink or struggle with the topic. Well organized and announces when each exam two weeks ahead to prepare for it.
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,"he's a very enthusiastic person, very nice and energetic. I like his lectures, he is very thorough with his calculations and makes sure to reexplain/mention how he got an answer even if its a calculation we learned how to do before, I find it very helpful because it helps connect material in my brain and if I forget something small I don't have to worry about getting lost."
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,"The most valuable characteristics of this instructor for my learning experience are they are approachable, empathetic, and respectful. I feel comfortable reaching out for help without feeling judged. This instructor does a good job at respecting everyone and their opinions."
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,Discord and the ease of access is good. All lecture notes uploaded is good. Lab over 2 lab periods is good instead of 2 labs per week.
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,The professor is passionate about the subject and mentions where things we learn appear in the real world and analogies that make the material easier to understand.
+CHEM_002_15559 Fall 2025,written,1,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,,,,,,,"office hours, always willing to assist or re-explain topics"
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,"Nothing else I have said so far the course is good, just I think since he have told us he havent thought chem 2 for long time so he takes time or some lectures are not fully complete or concepts have tiny mistakes even though are figured out in the class."
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,Faster grading
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,Maybe fixing my notes and organizing my time for this class
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,"more ALEKS assignment's and ALEKS reviews. particularly questions that pertain to calculations we are learning in lecture, I feel like we did a lot in the beginning and then kind of just stopped, I probably shouldn't be asking for more work but I paid for ALEKS and now I feel like I wasted my money."
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,Being more interactive in and outside of class.
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,"Take a break from college. I don't think I could stand another semester of waking up to work on assignments/study for tests then go back to sleep for 3 months while barely learning anything. If I was operating at normal capacity, I could easily power through the course and get a better grade as I've shown with much more difficult courses before."
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,I could've asked more questions and that would've improved my comprehension even more.
+CHEM_002_15559 Fall 2025,written,2,What might you have contributed to the course to improve your experience?,,,,,,,,,,,N-A
+CHEM_002_15559 Fall 2025,written,3,Please use the additional space to clarify any of your responses or to make other comments.,,,,,,,,,,,
+CHEM_002_15559 Fall 2025,written,3,Please use the additional space to clarify any of your responses or to make other comments.,,,,,,,,,,,"I know I sounded pretty critical but I do genuinely like Dr. K as my teacher, he clearly knows his stuff and it shines through during his lectures. I just feel like my experience would be greatly improved if the things I talked about would be addressed."
+CHEM_002_15559 Fall 2025,written,3,Please use the additional space to clarify any of your responses or to make other comments.,,,,,,,,,,,"Class alright, subject sucks (literally the worst parts of chemistry in one course), teacher is good at job and helpful, course structure is garbage though. Overall, college as a system sucks for learning things and I can't personally think of a way to improve the course to fix that."
+CHEM_002_15559 Fall 2025,written,3,Please use the additional space to clarify any of your responses or to make other comments.,,,,,,,,,,,
+CHEM_002_15559 Fall 2025,written,3,Please use the additional space to clarify any of your responses or to make other comments.,,,,,,,,,,,N-A

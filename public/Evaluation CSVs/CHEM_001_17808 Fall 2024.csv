@@ -1,0 +1,105 @@
+class_semester,section,question_number,question_text,response_option,weight,frequency,percent,response_rate_percent,n_responded,n_total,mean,std,median,written_response
+CHEM_001_17808 Fall 2024.pdf,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Disagree,1,0,0,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,1,The materials used for this course/appointment/interaction were helpful,Disagree,2,0,0,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,1,The materials used for this course/appointment/interaction were helpful,Agree,3,5,45.45,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Agree,4,6,54.55,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Disagree,1,0,0,57.89,11,19,3.45,0.52,3,
+CHEM_001_17808 Fall 2024.pdf,rating,2,The objectives of this course/appointment/interaction were explained and met,Disagree,2,0,0,57.89,11,19,3.45,0.52,3,
+CHEM_001_17808 Fall 2024.pdf,rating,2,The objectives of this course/appointment/interaction were explained and met,Agree,3,6,54.55,57.89,11,19,3.45,0.52,3,
+CHEM_001_17808 Fall 2024.pdf,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Agree,4,5,45.45,57.89,11,19,3.45,0.52,3,
+CHEM_001_17808 Fall 2024.pdf,rating,3,The course/appointment/interaction was well organized,Strongly Disagree,1,0,0,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,3,The course/appointment/interaction was well organized,Disagree,2,0,0,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,3,The course/appointment/interaction was well organized,Agree,3,5,45.45,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,3,The course/appointment/interaction was well organized,Strongly Agree,4,6,54.55,57.89,11,19,3.55,0.52,4,
+CHEM_001_17808 Fall 2024.pdf,rating,4,I had the opportunity to ask questions,Strongly Disagree,1,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,4,I had the opportunity to ask questions,Disagree,2,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,4,I had the opportunity to ask questions,Agree,3,1,9.09,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,4,I had the opportunity to ask questions,Strongly Agree,4,10,90.91,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,5,"I was able to get personal assistance, if needed",Strongly Disagree,1,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,5,"I was able to get personal assistance, if needed",Disagree,2,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,5,"I was able to get personal assistance, if needed",Agree,3,2,18.18,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,5,"I was able to get personal assistance, if needed",Strongly Agree,4,9,81.82,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Disagree,1,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Disagree,2,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Agree,3,3,27.27,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Agree,4,8,72.73,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Disagree,1,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,7,Questions were adequately covered during the course/appointment/interactions,Disagree,2,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,7,Questions were adequately covered during the course/appointment/interactions,Agree,3,3,27.27,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Agree,4,8,72.73,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Disagree,1,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,8,The instructor/counselor/librarian was clear when answering questions,Disagree,2,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,8,The instructor/counselor/librarian was clear when answering questions,Agree,3,3,27.27,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Agree,4,8,72.73,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Disagree,1,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Disagree,2,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Agree,3,3,27.27,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Agree,4,8,72.73,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Disagree,1,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Disagree,2,0,0,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Agree,3,3,27.27,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Agree,4,8,72.73,57.89,11,19,3.73,0.47,4,
+CHEM_001_17808 Fall 2024.pdf,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Disagree,1,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,11,The methods used by the instructor/counselor/librarian were effective,Disagree,2,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,11,The methods used by the instructor/counselor/librarian were effective,Agree,3,4,36.36,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Agree,4,7,63.64,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Disagree,1,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Disagree,2,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Agree,3,1,9.09,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Agree,4,10,90.91,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Disagree,1,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Disagree,2,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Agree,3,2,18.18,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Agree,4,9,81.82,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Disagree,1,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Disagree,2,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Agree,3,2,18.18,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Agree,4,9,81.82,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Disagree,1,0,0,57.89,11,19,3.36,0.5,3,
+CHEM_001_17808 Fall 2024.pdf,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Disagree,2,0,0,57.89,11,19,3.36,0.5,3,
+CHEM_001_17808 Fall 2024.pdf,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Agree,3,7,63.64,57.89,11,19,3.36,0.5,3,
+CHEM_001_17808 Fall 2024.pdf,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Agree,4,4,36.36,57.89,11,19,3.36,0.5,3,
+CHEM_001_17808 Fall 2024.pdf,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Disagree,1,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Disagree,2,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Agree,3,4,36.36,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Agree,4,7,63.64,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Disagree,1,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Disagree,2,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Agree,3,4,36.36,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Agree,4,7,63.64,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Disagree,1,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Disagree,2,0,0,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Agree,3,4,36.36,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Agree,4,7,63.64,57.89,11,19,3.64,0.5,4,
+CHEM_001_17808 Fall 2024.pdf,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Disagree,1,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Disagree,2,0,0,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Agree,3,1,9.09,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Agree,4,10,90.91,57.89,11,19,3.91,0.3,4,
+CHEM_001_17808 Fall 2024.pdf,rating,20,"If asked, I would recommend this course/service to other students",Strongly Disagree,1,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,20,"If asked, I would recommend this course/service to other students",Disagree,2,0,0,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,20,"If asked, I would recommend this course/service to other students",Agree,3,2,18.18,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,rating,20,"If asked, I would recommend this course/service to other students",Strongly Agree,4,9,81.82,57.89,11,19,3.82,0.4,4,
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,Dr. K is extremely knowledgeable and willing to help out wherever possible. He’s great at relating concepts and making them more understandable.
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,He has been able to help us memorize important information that will be used later in the course and was able to make is easy to understand.
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,Dr K. always explains things in a way people will understand. He will also keep explaining something until the student truly understands the concept.
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,"Very easy to talk to, makes me feel very comfortable asking questions and getting help."
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,Instructor makes the atmosphere comfortable enough to ask questions and not be judged.
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,Instructor's methods of instruction and assignment were concise and well-organized for this course.
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,Im glad we have an SI
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,"For my major and my career of choice it is important that I try to have a clear understanding of chemistry. Meaning I need to have a clear explanation of the course. Which is something this professor has provided. He uses many of the resources to reach us whether that would be discord, office hours, and straight through canvas. He also records the lectures and provides us with all the information on canvas."
+CHEM_001_17808 Fall 2024.pdf,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,47.37,9,19,,,,The option to get a pre recorded lecture for the days of class you miss when you give proper notice before hand.
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,None
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,No area needs to be improved
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,I feel like everything is working well so far.
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,No comment.
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,Was really good
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,I think the most important characteristic the instructor could work on is maybe just going more in depth but really it is hard to pack in a ton of information in a 50 min lecture so I think he is doing rather good.
+CHEM_001_17808 Fall 2024.pdf,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,No notes.
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,I wish there was a little more time during lecture.
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,Nothing to add
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,More group labs would make things easier to understand.
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,No comment.
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,Just work with your classmates. Working alone is bad.
+CHEM_001_17808 Fall 2024.pdf,written,4,What might you have contributed to the course to improve your experience?,,,,,31.58,6,19,,,,A more frequently updated canvas calendar to easily see when assignments were due.
+CHEM_001_17808 Fall 2024.pdf,written,5,Please use the additional space to clarify any of your responses or to make other comments.,,,,,10.53,2,19,,,,Highly recommended professor
+CHEM_001_17808 Fall 2024.pdf,written,5,Please use the additional space to clarify any of your responses or to make other comments.,,,,,10.53,2,19,,,,No comment.

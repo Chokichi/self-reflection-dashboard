@@ -1,0 +1,115 @@
+class_semester,section,question_number,question_text,response_option,weight,frequency,percent,response_rate_percent,n_responded,n_total,mean,std,median,written_response
+CHEM_020_14145 Fall 2024,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Disagree,1,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,1,The materials used for this course/appointment/interaction were helpful,Disagree,2,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,1,The materials used for this course/appointment/interaction were helpful,Agree,3,9,42.86,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,1,The materials used for this course/appointment/interaction were helpful,Strongly Agree,4,10,47.62,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Disagree,1,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,2,The objectives of this course/appointment/interaction were explained and met,Disagree,2,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,2,The objectives of this course/appointment/interaction were explained and met,Agree,3,9,42.86,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,2,The objectives of this course/appointment/interaction were explained and met,Strongly Agree,4,10,47.62,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,3,The course/appointment/interaction was well organized,Strongly Disagree,1,1,4.76,91.3,21,23,3.48,0.75,4,
+CHEM_020_14145 Fall 2024,rating,3,The course/appointment/interaction was well organized,Disagree,2,0,0,91.3,21,23,3.48,0.75,4,
+CHEM_020_14145 Fall 2024,rating,3,The course/appointment/interaction was well organized,Agree,3,8,38.1,91.3,21,23,3.48,0.75,4,
+CHEM_020_14145 Fall 2024,rating,3,The course/appointment/interaction was well organized,Strongly Agree,4,12,57.14,91.3,21,23,3.48,0.75,4,
+CHEM_020_14145 Fall 2024,rating,4,I had the opportunity to ask questions,Strongly Disagree,1,1,4.76,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,4,I had the opportunity to ask questions,Disagree,2,0,0,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,4,I had the opportunity to ask questions,Agree,3,9,42.86,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,4,I had the opportunity to ask questions,Strongly Agree,4,11,52.38,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,5,"I was able to get personal assistance, if needed",Strongly Disagree,1,1,4.76,91.3,21,23,3.43,0.81,4,
+CHEM_020_14145 Fall 2024,rating,5,"I was able to get personal assistance, if needed",Disagree,2,1,4.76,91.3,21,23,3.43,0.81,4,
+CHEM_020_14145 Fall 2024,rating,5,"I was able to get personal assistance, if needed",Agree,3,7,33.33,91.3,21,23,3.43,0.81,4,
+CHEM_020_14145 Fall 2024,rating,5,"I was able to get personal assistance, if needed",Strongly Agree,4,12,57.14,91.3,21,23,3.43,0.81,4,
+CHEM_020_14145 Fall 2024,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Disagree,1,1,4.76,91.3,21,23,3.38,0.8,4,
+CHEM_020_14145 Fall 2024,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Disagree,2,1,4.76,91.3,21,23,3.38,0.8,4,
+CHEM_020_14145 Fall 2024,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Agree,3,8,38.1,91.3,21,23,3.38,0.8,4,
+CHEM_020_14145 Fall 2024,rating,6,The instructor/counselor/librarian encouraged continued student interactions,Strongly Agree,4,11,52.38,91.3,21,23,3.38,0.8,4,
+CHEM_020_14145 Fall 2024,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Disagree,1,1,4.76,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,7,Questions were adequately covered during the course/appointment/interactions,Disagree,2,2,9.52,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,7,Questions were adequately covered during the course/appointment/interactions,Agree,3,8,38.1,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,7,Questions were adequately covered during the course/appointment/interactions,Strongly Agree,4,10,47.62,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Disagree,1,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,8,The instructor/counselor/librarian was clear when answering questions,Disagree,2,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,8,The instructor/counselor/librarian was clear when answering questions,Agree,3,9,42.86,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,8,The instructor/counselor/librarian was clear when answering questions,Strongly Agree,4,10,47.62,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Disagree,1,1,4.76,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Disagree,2,0,0,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Agree,3,9,42.86,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,9,The instructor/counselor/librarian was receptive to student views and opinions,Strongly Agree,4,11,52.38,91.3,21,23,3.43,0.75,4,
+CHEM_020_14145 Fall 2024,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Disagree,1,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Disagree,2,1,4.76,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Agree,3,9,42.86,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,10,Enough time was allowed for exams/assignments/questions/ discussion,Strongly Agree,4,10,47.62,91.3,21,23,3.33,0.8,3,
+CHEM_020_14145 Fall 2024,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Disagree,1,1,4.76,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,11,The methods used by the instructor/counselor/librarian were effective,Disagree,2,2,9.52,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,11,The methods used by the instructor/counselor/librarian were effective,Agree,3,8,38.1,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,11,The methods used by the instructor/counselor/librarian were effective,Strongly Agree,4,10,47.62,91.3,21,23,3.29,0.85,3,
+CHEM_020_14145 Fall 2024,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Disagree,1,1,4.76,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Disagree,2,0,0,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Agree,3,5,23.81,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,12,The instructor/counselor/librarian is knowledgeable in their area of expertise,Strongly Agree,4,15,71.43,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Disagree,1,1,4.76,91.3,21,23,3.57,0.75,4,
+CHEM_020_14145 Fall 2024,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Disagree,2,0,0,91.3,21,23,3.57,0.75,4,
+CHEM_020_14145 Fall 2024,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Agree,3,6,28.57,91.3,21,23,3.57,0.75,4,
+CHEM_020_14145 Fall 2024,rating,13,The instructor/counselor/librarian is enthusiastic about teaching/assisting students,Strongly Agree,4,14,66.67,91.3,21,23,3.57,0.75,4,
+CHEM_020_14145 Fall 2024,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Disagree,1,1,4.76,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Disagree,2,0,0,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Agree,3,5,23.81,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,14,"The instructor/counselor/librarian shows respect for students regardless of ethnicity, gender, or orientation",Strongly Agree,4,15,71.43,91.3,21,23,3.62,0.74,4,
+CHEM_020_14145 Fall 2024,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Disagree,1,2,9.52,91.3,21,23,3.29,0.96,4,
+CHEM_020_14145 Fall 2024,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Disagree,2,1,4.76,91.3,21,23,3.29,0.96,4,
+CHEM_020_14145 Fall 2024,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Agree,3,7,33.33,91.3,21,23,3.29,0.96,4,
+CHEM_020_14145 Fall 2024,rating,15,The results of the course/appointments/interaction accurately reflects my performance,Strongly Agree,4,11,52.38,91.3,21,23,3.29,0.96,4,
+CHEM_020_14145 Fall 2024,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Disagree,1,1,4.76,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Disagree,2,0,0,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Agree,3,7,33.33,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,16,The instructor/counselor/librarian is accommodating to students of all abilities,Strongly Agree,4,13,61.9,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Disagree,1,1,4.76,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Disagree,2,0,0,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Agree,3,7,33.33,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,17,A proper atmosphere for learning/discussion/assistance was maintained,Strongly Agree,4,13,61.9,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Disagree,1,1,4.76,91.3,21,23,3.29,0.78,3,
+CHEM_020_14145 Fall 2024,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Disagree,2,1,4.76,91.3,21,23,3.29,0.78,3,
+CHEM_020_14145 Fall 2024,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Agree,3,10,47.62,91.3,21,23,3.29,0.78,3,
+CHEM_020_14145 Fall 2024,rating,18,The course/appointment/interaction was beneficial towards my educational goals,Strongly Agree,4,9,42.86,91.3,21,23,3.29,0.78,3,
+CHEM_020_14145 Fall 2024,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Disagree,1,1,4.76,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Disagree,2,0,0,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Agree,3,7,33.33,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,19,"If asked, I would recommend this instructor/counselor/librarian to other students",Strongly Agree,4,13,61.9,91.3,21,23,3.52,0.75,4,
+CHEM_020_14145 Fall 2024,rating,20,"If asked, I would recommend this course/service to other students",Strongly Disagree,1,1,4.76,91.3,21,23,3.48,0.81,4,
+CHEM_020_14145 Fall 2024,rating,20,"If asked, I would recommend this course/service to other students",Disagree,2,1,4.76,91.3,21,23,3.48,0.81,4,
+CHEM_020_14145 Fall 2024,rating,20,"If asked, I would recommend this course/service to other students",Agree,3,6,28.57,91.3,21,23,3.48,0.81,4,
+CHEM_020_14145 Fall 2024,rating,20,"If asked, I would recommend this course/service to other students",Strongly Agree,4,13,61.9,91.3,21,23,3.48,0.81,4,
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,Very clear lectures. Makes a course thats difficult fun
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,"Dr. Kawagoe holds office hours everyday before class in which he is available for nay questions we may have whether it be about the homework assigned, lab material, or test corrections. He is always willing to answer any and all questions asked and expresses a genuine care for the success of his students."
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,"The most valuable characteristics of this instructor and course have been the clear communication, engaging teaching style, and the instructor’s ability to make complex topics easier to understand. The course was well-organized, and the instructor created a supportive learning environment, encouraging participation and critical thinking. These qualities have greatly enhanced my learning experience."
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,"funny, cares for his students to succeed"
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,Dr. K is willing to anwer any questions we may have. He is very understanding if we have a date we can not make an exam so long as we have a valid excuse and I feel it is very accommodating to some of us who have unfortunate circumstances come up.
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,The Lab was very interactive
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,"I really enjoy the professor, he wants every student to succeed, regardless if they understand the assignment or is having challenges. He gives us so many opportunities for us to make up an assignment and make up the grade."
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,He goes into depth during lab experiments about what will be handled for that specific lab as well as going over the procedures to take if something were to go wrong with the experiment which is something I really enjoy.
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,We get to go to the lab and do an experiment about he lecture we took that week
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,very enthusiastic
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,Examples of problems in class
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,Great professor with lots of knowledge that wants his students to succeed
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,"All resources are on canvas, and the instruction is very clear"
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,I like the old online lecture very helpful
+CHEM_020_14145 Fall 2024,written,2,Please indicate the important characteristics of this instructor/course which has been most valuable for your learning experience.,,,,,65.22,15,23,,,,Listens to students' concerns
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,"I can’t think of anything for the instructor to improve. He is well-organized, knowledgeable, and approachable, which makes chemistry feel less intimidating. He sets reasonable expectations for assignments and exams and is down to earth and helpful to all students."
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,"Explaining more thoroughly or slower, a little ahead of himself"
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,I feel having started with an SI or tutor from the beginning of the semester could have helped me. For the future I feel this will type of help will be beneficial to students.
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,"I think maybe working closer with the tutor. I went to the tutor before a quiz and they did not even address the type of questions the quiz focused on, I felt very unprepared for the quiz when that was the whole reason I went to tutoring early before class"
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,"I really like how he communicates with us, and talks to us as normal individuals."
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,I believe he can more into depth on how to solve specific problems during labs by using examples because I am more of a visual learner opposed to figuring out myself.
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,Nothing
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,Going over harder homework problems in class
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,He’s pretty fire
+CHEM_020_14145 Fall 2024,written,3,Please indicate characteristics of this instructor/course which you feel are most important for him/her to work on improving (particularly aspects not covered,,,,,,,,,,,N/A
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,"I don't think there is anything I would contribute to the course to improve my experience, Dr. K offers all of the material his students need to be successful and the overall structure of his class is very organized."
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,"To improve my experience in the course, I could have contributed by participating more actively in class discussions."
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,questions attributed to homework soecifically
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,Putting more time and being strict on myself is what I feel will help me.
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,Getting an outside tutor
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,I believe I could study much more than I was previously at the moment.
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,I put more time in the course to understand it more.
+CHEM_020_14145 Fall 2024,written,4,What might you have contributed to the course to improve your experience?,,,,,34.78,8,23,,,,Tutoring was good helped me a lot
+CHEM_020_14145 Fall 2024,written,5,Please use the additional space to clarify any of your responses or to make other comments.,,,,,4.35,1,23,,,,Dr. K is one of the best professors I’ve had. I would definitely recommend his class to students looking for a fair and solid education in chemistry.
